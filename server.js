@@ -7,7 +7,7 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.COLDCoffee_API_KEY;
-const API_URL = process.env.IMAGE_API_URL || "https://coldcoffee.top/v1/v1/images/generations";
+const API_URL = process.env.IMAGE_API_URL || "https://coldcoffee.top/v1/images/generations";
 const MODEL = process.env.IMAGE_MODEL || "gpt-image-2.6-flare";
 
 const __filename = fileURLToPath(import.meta.url);
