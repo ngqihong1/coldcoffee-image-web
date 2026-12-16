@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101426">
+  <title>AI 图片工作台</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="mark">✦</div>
+      <div><h1>AI 图片工作台</h1><p>ColdCoffee 图片生成测试版</p></div>
+      <span id="status" class="status">检查服务中</span>
+    </header>
+
+    <section class="panel">
+      <label for="prompt">图片描述</label>
+      <textarea id="prompt" maxlength="1500" placeholder="例如：一位成年女性游戏角色，精致的 3D 写实建模，优雅的时尚造型，柔和棚拍灯光，完整人物设定图……"></textarea>
+      <div class="hint">请使用符合模型及服务商规则的描述；不要输入真实人物的私密影像请求。</div>
+
+      <div class="controls">
+        <div>
+          <label for="size">图片尺寸</label>
+          <select id="size">
+            <option value="1024x1024">正方形 · 1024×1024</option>
+            <option value="1024x1536">竖图 · 1024×1536</option>
+            <option value="1536x1024">横图 · 1536×1024</option>
+          </select>
+        </div>
+        <div>
+          <label for="count">生成数量</label>
+          <select id="count">
+            <option value="1">1 张</option>
+            <option value="2">2 张</option>
+          </select>
+        </div>
+      </div>
+      <button id="generate">生成图片</button>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="results">
+      <h2>生成结果</h2>
+      <div id="gallery" class="gallery"><p class="empty">生成的图片会显示在这里。</p></div>
+    </section>
+    <footer>测试版 · API 密钥只保存在服务器端</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
